@@ -3,8 +3,8 @@
 ## File cần chuẩn bị:
 
 - **APK:**
-  - **Chính:** [Google Drive](https://drive.google.com/file/d/1a-h3AbptmU9nfyViMXZinCowCjz12J0d/view?usp=sharing)
-  - **Dự Phòng:** [MEGA](https://mega.nz/file/LvZx1CDB#STXPXOBhah4F4ApPk3CZLZ3A3jIQF9JtghzkoB0JFI0)
+  - **Chính:** [Google Drive](https://drive.google.com/file/d/1jjVVLbHpDiHMlkMmw9w9-mY4LCyGNQaU/view?usp=sharing)
+  - **Dự Phòng:** [MEGA](https://mega.nz/file/Cr5QWCyZ#eCylTmNGoHVKr2TZ5vvhox93N4ZkgqYV1p0i8P6BdvA)
 
 - **DATA:**
   - **Chính:** [Google Drive](https://drive.google.com/file/d/1Mss-M2AFH2s56aW1WqPbgO8l8j93Dlxq/view)
