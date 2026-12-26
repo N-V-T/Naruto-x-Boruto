@@ -13,6 +13,6 @@
 ## Cách cài đặt:
 
 1. Tải xuống và cài đặt APK.
-2. Tải xuống và giải nén tệp `.7z` để lấy thư mục game (chứa `default.xex` và các thư mục `data`, `dlc`).
+2. Tải xuống và giải nén tệp DATA để lấy thư mục game.
 3. Mở ứng dụng, cấp quyền truy cập tệp, nhấn **CHOOSE GAME FILES** (hoặc vào **Game files**), chọn **Game folder**, sau đó chọn thư mục game đã giải nén bằng **USE THIS FOLDER**.
 4. Nhấn **PLAY** để bắt đầu game.
